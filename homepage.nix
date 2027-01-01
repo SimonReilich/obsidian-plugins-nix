@@ -6,22 +6,22 @@
 
 pkgs.stdenv.mkDerivation rec {
   pname = "obsidian.plugins.homepage";
-  version = "4.5.0";
+  version = "4.6.1";
   repo = "https://github.com/mirnovov/obsidian-homepage";
 
   mainJs = pkgs.fetchurl {
     url = "${repo}/releases/download/${version}/main.js";
-    sha256 = "sha256-VnsU5ueRMwG0bZth/TakCB+n3hgY8ZJsH8tYZ5KqsgE=";
+    sha256 = "sha256-+Qocs57A520/Ir0xBbWUMzRscpx8/VkaYucVykIE+ZA=";
   };
 
   manifest = pkgs.fetchurl {
     url = "${repo}/releases/download/${version}/manifest.json";
-    sha256 = "sha256-Xn4gCFyVLRChDTc8pXGFFpl/UrLf6uFifK/Jxw+N8pw=";
+    sha256 = "sha256-BS66Zn3a7ZvVXxlccRUQhltQTyRbrBGgYuhsVtqVM1Y=";
   };
 
   stylesCss = pkgs.fetchurl {
     url = "${repo}/releases/download/${version}/manifest.json";
-    sha256 = "sha256-Xn4gCFyVLRChDTc8pXGFFpl/UrLf6uFifK/Jxw+N8pw=";
+    sha256 = "sha256-BS66Zn3a7ZvVXxlccRUQhltQTyRbrBGgYuhsVtqVM1Y=";
   };
 
   phases = [ "installPhase" ];
