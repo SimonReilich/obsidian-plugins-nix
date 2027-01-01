@@ -20,7 +20,7 @@
         note-linker = pkgs.callPackage ./note-linker.nix { };
         tag-wrangler = pkgs.callPackage ./tag-wrangler.nix { };
         templater = pkgs.callPackage ./templater.nix { };
-        tikzjax = pkgs.callPackage ./tikzjax.nix { };
+        tikzjax-next = pkgs.callPackage ./tikzjax-next.nix { };
       };
 
       checks.${system} = self.packages.${system};
